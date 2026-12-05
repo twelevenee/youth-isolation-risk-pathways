@@ -92,7 +92,7 @@ Only cumulative risk and, marginally, life satisfaction hold under survey weight
 - Cross-sectional data: causal direction cannot be established. Health, satisfaction and depression may be consequences of withdrawal.
 - Only 111 respondents meet the strict withdrawal definition.
 - Variables were screened and tested on the same data, so p-values are exploratory.
-- The Firth models ignore survey weights. Intervals reported here use the Fisher information (`code/verify_weighted.py`); the saved notebook output shows an earlier optimiser-based approximation.
+- The Firth models ignore survey weights; their intervals use the Fisher information. Survey-weighted logistic models are reported alongside as the main or sensitivity estimates.
 - People who are withdrawn may be less likely to answer surveys.
 
 ## Notes on the poster
