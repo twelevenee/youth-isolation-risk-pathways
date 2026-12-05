@@ -2,9 +2,9 @@
 
 An analysis of the 2024 Korean Youth Life Survey (N = 15,098, ages 19-34) asking how structural disadvantage (unemployment, low income, low education, low household assets) accumulates and combines around social isolation, and whether entering isolation risk and sliding into severe withdrawal follow the same pattern.
 
-**Authors:** 김수민 (Global Economics), 김제이 (Applied Artificial Intelligence), 김혜민 (Global Economics), Sungkyunkwan University
+**Authors:**  **Jey Kim** (Applied Artificial Intelligence), Sumin Kim (Global Economics),Hyemin Kim (Global Economics), Sungkyunkwan University
 
-**My role (김제이):** I led the project end to end. I chose the research question and the dataset, wrote all of the analysis code in this repository, and designed the poster.
+**My role (Jey Kim):** I led the project end to end. I chose the research question and the dataset, wrote all of the analysis code in this repository, and designed the poster.
 
 **Recognition**
 - Honorable Mention (장려상), 경인행정학회 student research conference, poster session (2026)
